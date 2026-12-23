@@ -1,0 +1,8 @@
+name = "kinex-skills"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[[rules]]
+type = "Text"
+globs = ["**/*.md"]
+fallthrough = true
