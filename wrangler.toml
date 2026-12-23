@@ -4,5 +4,5 @@ compatibility_date = "2026-01-01"
 
 [[rules]]
 type = "Text"
-globs = ["**/*.md"]
+globs = ["**/*.md", "**/*.py"]
 fallthrough = true

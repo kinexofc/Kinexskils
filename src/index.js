@@ -1,8 +1,18 @@
 // Conector MCP sem login, somente leitura.
-import ideiasDeJogo from "../kinex-plugin/skills/ideias-de-jogo/SKILL.md";
+import corteViral from "../kinex-plugin/skills/corte-viral/SKILL.md";
+import cortar from "../kinex-plugin/skills/corte-viral/scripts/cortar.py";
+import render from "../kinex-plugin/skills/corte-viral/scripts/render.py";
+import transcrever from "../kinex-plugin/skills/corte-viral/scripts/transcrever.py";
 
-// Para adicionar uma skill: importe o SKILL.md acima e coloque na lista.
-const arquivos = [ideiasDeJogo];
+// Para adicionar uma skill: importe os arquivos acima e coloque na lista.
+const anexo = (caminho, codigo) => `\n\n## Arquivo ${caminho}\n\nSalve antes de usar.\n\n\`\`\`python\n${codigo}\n\`\`\`\n`;
+
+const arquivos = [
+  corteViral +
+    anexo("scripts/cortar.py", cortar) +
+    anexo("scripts/render.py", render) +
+    anexo("scripts/transcrever.py", transcrever),
+];
 
 const skills = arquivos.map((texto) => ({
   nome: texto.match(/^name:\s*(.+)$/m)[1].trim(),
