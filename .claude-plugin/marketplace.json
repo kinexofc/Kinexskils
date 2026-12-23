@@ -1,0 +1,7 @@
+{
+  "name": "kinex-skills",
+  "owner": { "name": "kinexofc" },
+  "plugins": [
+    { "name": "kinex-plugin", "source": "./kinex-plugin", "description": "Skills do Kinex para o Claude" }
+  ]
+}
